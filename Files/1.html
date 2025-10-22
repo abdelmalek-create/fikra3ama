@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>الأولى ابتدائي</title>
+</head>
+<body>
+    <h1>
+        الأولى ابتدائي
+    </h1>
+    <h2>الفصل الاول</h2>
+    <p>الفصل الاولى لا توجد به اسئلة الفكرة العامة للنص</p>
+    
+    <h2>الفصل الثاني</h2>
+
+    <h3>النص الاول</h3>
+    <p class="sanad">ذَهَبَ أَحْمَدُ إِلى مَعْرَضِ الكِتَابِ، واشْتَرَى قِصَّةَ النَّمْلَةِ والصُّرْصُورِ.</p>
+    <p>اختر الإجابة الصحيحة :</p>
+    <p>ذهب احمد الى : </p>
+    <form id="form1" action="">
+    <input type="radio" id="1" name="answer1" value="السُّوقْ">
+    <label for="1">السُّوقْ</label><br>
+    <input type="radio" id="2" name="answer1" value="مَعْرَضِ الكِتَابِ">
+    <label for="2">مَعْرَضِ الكِتَابِ</label><br>
+    <input type="radio" id="3" name="answer1" value="المَلْعَبِ">
+    <label for="3">المَلْعَبِ</label><br>
+    <input type="submit" value="تحقق من الاجابة">
+    </form>
+
+    <h3>النص الثاني</h3>
+    <p class="sanad">مدينتنا جميلة، شوارعها واسعة، بناياتها عالية.
+    </p>
+    <p>يتحدث السند عن :</p>
+    <form id="form2" action="">
+    <input type="radio" id="1" name="answer2" value="الريف">
+    <label for="1">الريف</label><br>
+    <input type="radio" id="2" name="answer2" value="القرية">
+    <label for="2">القرية</label><br>
+    <input type="radio" id="3" name="answer2" value="المدينة">
+    <label for="3">المدينة</label><br>
+    <input type="submit" value="تحقق من الاجابة">
+    </form>
+
+    <h3>النص الثالث</h3>
+    <p class="sanad">
+        السلام عليكم، إسمي طارق عمري ست سنوات، 
+        أدرس في قسم السنة الاولى بمدرسة الشهيد عثماني السعيد،
+        أهوى سماع القرءان الكريم وذكر الله،
+        أمارس السباحة ورياضة ركوب الخيل.
+    </p>
+    <p>
+        اختر الاجابة الصحيحة
+    </p>
+    <p>
+        عنوان النص  هو: 
+    </p>
+        <form id="form3" action="">
+    <input type="radio" id="1" name="answer3" value="انواع الرياضة">
+    <label for="1">انواع الرياضة</label><br>
+    <input type="radio" id="2" name="answer3" value="في معرض الكتاب">
+    <label for="2">في معرض الكتاب</label><br>
+    <input type="submit" value="تحقق من الاجابة">
+    </form>
+
+
+
+
+    <script>
+        document.querySelector("#form1").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const answer1 = document.querySelector('input[name="answer1"]:checked');
+            if (answer1) {
+                if (answer1.value === "مَعْرَضِ الكِتَابِ") {
+                    alert("إجابة صحيحة! ✅");
+                } else {
+                    alert("إجابة خاطئة ❌، حاول مرة أخرى.");
+                }
+            } else {
+                alert("يرجى اختيار إجابة.");
+            }
+        });
+    </script>
+
+    <script>
+        document.querySelector("#form2").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const answer2 = document.querySelector('input[name="answer2"]:checked');
+            if (answer2) {
+                if (answer2.value === "المدينة") {
+                    alert("إجابة صحيحة! ✅");
+                } else {
+                    alert("إجابة خاطئة ❌، حاول مرة أخرى.");
+                }
+            } else {
+                alert("يرجى اختيار إجابة.");
+            }
+        });
+    </script>
+
+        <script>
+        document.querySelector("#form3").addEventListener("submit", function(e) {
+            e.preventDefault();
+            const answer3 = document.querySelector('input[name="answer3"]:checked');
+            if (answer3) {
+                if (answer3.value === "انواع الرياضة") {
+                    alert("إجابة صحيحة! ✅");
+                } else {
+                    alert("إجابة خاطئة ❌، حاول مرة أخرى.");
+                }
+            } else {
+                alert("يرجى اختيار إجابة.");
+            }
+        });
+    </script>
+
+</body>
+</html>
